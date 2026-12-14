@@ -1,0 +1,41 @@
+test_bad_attributes (test_check.Checks.test_bad_attributes) ... ok
+test_bad_class (test_check.Checks.test_bad_class) ... ok
+test_bad_ignore (test_check.Checks.test_bad_ignore) ... ok
+test_bad_json (test_check.Checks.test_bad_json) ... ok
+test_bad_node (test_check.Checks.test_bad_node) ... ok
+test_bad_properties (test_check.Checks.test_bad_properties) ... ok
+test_bom (test_check.Checks.test_bom) ... ok
+test_cli (test_check.Checks.test_cli) ... ok
+test_depth (test_check.Checks.test_depth) ... ok
+test_duplicate (test_check.Checks.test_duplicate) ... ok
+test_duplicate_key (test_check.Checks.test_duplicate_key) ... ok
+test_empty (test_check.Checks.test_empty) ... ok
+test_engine_failure (test_check.Checks.test_engine_failure) ... ok
+test_engine_missing (test_check.Checks.test_engine_missing) ... ok
+test_engine_mock (test_check.Checks.test_engine_mock) ... ok
+test_invalid (test_check.Checks.test_invalid) ... ok
+test_metadata (test_check.Checks.test_metadata) ... ok
+test_missing (test_check.Checks.test_missing) ... ok
+test_missing_file (test_check.Checks.test_missing_file) ... ok
+test_missing_tree (test_check.Checks.test_missing_tree) ... ok
+test_mixed_path (test_check.Checks.test_mixed_path) ... ok
+test_multi (test_check.Checks.test_multi) ... ok
+test_name (test_check.Checks.test_name) ... ok
+test_nonfinite (test_check.Checks.test_nonfinite) ... ok
+test_nul (test_check.Checks.test_nul) ... ok
+test_optional_bad (test_check.Checks.test_optional_bad) ... ok
+test_optional_existing (test_check.Checks.test_optional_existing) ... ok
+test_optional_missing (test_check.Checks.test_optional_missing) ... ok
+test_outside (test_check.Checks.test_outside) ... ok
+test_project_metadata (test_check.Checks.test_project_metadata) ... ok
+test_required_missing (test_check.Checks.test_required_missing) ... ok
+test_required_object (test_check.Checks.test_required_object) ... ok
+test_strict (test_check.Checks.test_strict) ... ok
+test_valid (test_check.Checks.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.057s
+
+OK
+
+Actual engine check: unavailable (Rojo not installed). CI and real-world projects not tested.

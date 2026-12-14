@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "rojo-check"
+version = "1.1.0"
+description = "Offline preflight checker for Roblox Rojo projects"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+[project.scripts]
+rojo-check = "rojo_check:main"
+[tool.setuptools]
+py-modules = ["rojo_check"]
